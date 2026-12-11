@@ -1,11 +1,11 @@
-import { Container } from "../components/Container/Container";
-import { Header } from "../widgets/Header/Header";
+import { Route, Routes } from "react-router-dom";
+import { DashboardPage } from "../pages";
 
 function App() {
   return (
-    <Container>      
-      <Header isMoodLogged={false}/>
-    </Container>
+    <Routes>
+      <Route path="/" element={<DashboardPage />} />
+    </Routes>
   );
 }
 

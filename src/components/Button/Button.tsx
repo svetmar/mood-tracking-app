@@ -1,15 +1,15 @@
 import type { ReactNode } from "react";
-import styles from './Button.module.css';
+import styles from "./Button.module.css";
 
 export type ButtonProps = {
-    children: ReactNode;
-    onClick?: () => void;
+  children: ReactNode;
+  onClick?: () => void;
 };
 
-export function Button({children, onClick}: ButtonProps) {
-    return (
-        <button onClick={onClick} className={styles.button}>
-            {children}
-        </button>
-    )
+export function Button({ children, onClick }: ButtonProps) {
+  return (
+    <button onClick={onClick} className={styles.button}>
+      {children}
+    </button>
+  );
 }

@@ -1,18 +1,28 @@
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding-bottom: 64px;
+}
+
 .navBarContainer {
-    width: 100%;
-    height: 40px;
-    display: flex;
-    justify-content: space-between;
-    background-color: transparent;
-    margin-top: 40px;
-    /* margin-top: var(--page-margin-top); */
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  background-color: transparent;
 }
 
 .buttonContainer {
-    width: 100%;
-    height: 188px;
-    /* height: var(--mood-button-container-height); */
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1199px) {
+  /*tablet */
+  .headerContainer {
+    padding-bottom: 48px;
+  }
 }
