@@ -1,0 +1,19 @@
+.errorContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.errorContainer img {
+  width: 200px;
+  height: 100%;
+}
+
+.errorContainer p {
+  text-align: center;
+  color: var(--color-text);
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}

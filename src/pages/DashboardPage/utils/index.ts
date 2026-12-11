@@ -1,0 +1,1 @@
+export { getRandomQuote } from "./getRandomQuote";

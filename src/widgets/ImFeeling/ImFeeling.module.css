@@ -1,0 +1,93 @@
+.imFeelingContainer {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-columns: 246px;
+  justify-content: space-between;
+  align-content: space-between;
+  height: 100%;
+}
+
+.mood {
+  color: var(--color-text);
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  font-size: 32px;
+  line-height: 140%;
+  opacity: 0.7;
+}
+
+.moodLabel {
+  font-size: 40px;
+  line-height: 120%;
+}
+
+.image {
+  position: absolute;
+  width: 320px;
+  height: auto;
+  right: 40.34px;
+  top: 50.01px;
+}
+
+.quote {
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: flex-end;
+}
+
+.quote svg {
+  color: var(--color-accent);
+}
+
+.quoteText {
+  font-size: 18px;
+  line-height: 130%;
+  letter-spacing: 0;
+  font-weight: 500;
+  font-style: italic;
+}
+
+@media (max-width: 767px) {
+  .imFeelingContainer {
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "heading"
+      "image"
+      "quote";
+    justify-items: center;
+    gap: 32px;
+  }
+
+  .heading {
+    grid-area: "heading";
+  }
+
+  .mood {
+    align-items: center;
+  }
+
+  .quote {
+    align-items: center;
+    grid-area: "quote";
+  }
+
+  .quoteText {
+    text-align: center;
+  }
+
+  .image {
+    position: static;
+    width: 200px;
+    max-width: 100%;
+    grid-area: "image";
+  }
+}
