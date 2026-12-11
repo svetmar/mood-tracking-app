@@ -1,36 +1,39 @@
 .greetingContainer {
-    height: 160px;
-    /* height: var(--greeting-height); */
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    /* gap: var(--greeting-gap); */
-    margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 64px;
 }
 
 .greeting {
-    color: var(--color-accent);
-    font-size: 32px;
-    font-weight: 700;
-    line-height: 140%;
-    letter-spacing: -0.3px;
-    text-align: center;
+  color: var(--color-accent);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: -0.3px;
+  text-align: center;
 }
 
 .title {
-    color: var(--color-text);
-    font-size: 52px;
-    font-weight: 700;
-    line-height: 140%;
-    letter-spacing: -2px;
-    text-align: center;
+  color: var(--color-text);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: -2px;
+  text-align: center;
 }
 
 .date {
-    color: var(--color-muted);
-    font-size: 18px;
-    font-weight: 500;
-    line-height: 120%;
-    letter-spacing: 0;
-    text-align: center;
+  color: var(--color-muted);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .greetingContainer {
+    gap: 16px;
+  }
 }
