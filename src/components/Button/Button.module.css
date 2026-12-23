@@ -11,3 +11,12 @@
   border-radius: 10px;
   cursor: pointer;
 }
+
+.button:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-inner);
+}
+
+.button:hover {
+  background-color: var(--color-accent-hover);
+}

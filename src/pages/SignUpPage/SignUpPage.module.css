@@ -1,0 +1,39 @@
+.signUpContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.signUpForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.formFields {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.signUpButton {
+  width: 100%;
+  padding-block: 12px;
+}
+
+.signUpPageFooter {
+  width: 100%;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 140%;
+  letter-spacing: -0.3px;
+  color: var(--color-muted);
+}
+
+.signUpPageLink {
+  color: var(--color-accent);
+  text-decoration: none;
+}

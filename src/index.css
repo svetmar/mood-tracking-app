@@ -30,6 +30,7 @@
   --color-text: #21214d;
   --color-accent: #4865db;
   --color-muted: #57577b;
+  --color-accent-hover: #2a4cd5;
 
   --color-mood-very-sad: #ff9b99;
   --color-mood-sad: #b8b1ff;
@@ -39,6 +40,10 @@
 
   --color-border-light: #e0e6fa;
   --color-bg: #fff;
+
+  --color-error: #e60013;
+
+  --ring-inner: 0 0 0 3px var(--color-bg), 0 0 0 5px var(--color-accent);
 
   font-family: "Reddit Sans", sans-serif;
   font-weight: 400;

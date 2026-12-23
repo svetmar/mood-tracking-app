@@ -2,6 +2,11 @@
   position: relative;
 }
 
+.userMenuButton:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-inner);
+}
+
 .userMenuButton {
   display: flex;
   gap: 10px;

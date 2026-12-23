@@ -9,3 +9,4 @@ export { MoodVeryHappy } from "./MoodVeryHappy";
 export { Sleep } from "./Sleep";
 export { Quote } from "./Quote";
 export { Stars } from "./Stars";
+export { Info } from "./Info";

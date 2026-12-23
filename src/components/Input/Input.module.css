@@ -1,0 +1,35 @@
+.input {
+  border: 1px solid #9393b7;
+  box-shadow: 0 1px 2px 0 color-mix(in srgb, var(--color-text) 5%, transparent);
+  padding: 12px 16px;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: -0.3px;
+  color: var(--color-text);
+  width: 100%;
+  border-radius: 10px;
+  height: 49px;
+}
+
+.input::placeholder {
+  color: var(--color-muted);
+}
+
+.input:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-inner);
+}
+
+.input:hover {
+  border-color: var(--color-muted);
+}
+
+.input:active {
+  border-color: var(--color-muted);
+}
+
+.error {
+  border-color: var(--color-error);
+}
