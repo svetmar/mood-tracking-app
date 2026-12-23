@@ -5,6 +5,11 @@
   text-decoration: none;
 }
 
+.logoContainer:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-inner);
+}
+
 .logoHeader {
   font-weight: 700;
   color: var(--color-text);

@@ -1,14 +1,17 @@
-import type { ReactNode } from "react";
+import type { ButtonHTMLAttributes } from "react";
 import styles from "./Button.module.css";
+import clsx from "clsx";
 
-export type ButtonProps = {
-  children: ReactNode;
-  onClick?: () => void;
-};
+export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement>;
 
-export function Button({ children, onClick }: ButtonProps) {
+export function Button({
+  children,
+  type = "button",
+  className,
+  ...props
+}: ButtonProps) {
   return (
-    <button onClick={onClick} className={styles.button}>
+    <button type={type} className={clsx(styles.button, className)} {...props}>
       {children}
     </button>
   );

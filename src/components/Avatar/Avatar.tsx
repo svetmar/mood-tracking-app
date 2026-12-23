@@ -29,7 +29,7 @@ export function DefaultAvatar({ size }: DefaultAvatarProps) {
 }
 
 export type AvatarProps = {
-  src?: string;
+  src?: string | null;
   alt?: string;
   size?: 40 | 64;
 };
